@@ -1,2 +1,3 @@
 Name: Layla
 Favourite Subject: Computer Science
+learning Git is fun!
